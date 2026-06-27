@@ -1,0 +1,4 @@
+model,accuracy
+ExtraTrees,47.09
+GradientBoosting,54.65
+ANN,53.49

@@ -1,0 +1,10 @@
+id,user_id,cid,timestamp,from_bank,from_account,to_bank,to_account,amount_received,receiving_currency,amount_paid,payment_currency,payment_format,predicted_label,created_at,recon_error,risk_score,risk_level
+1,6,C0987,2025-08-08 12:45,8,85944890,9,87878471,1000000.0,Indian Rupee,1000000.0,Euro,Reinvestment,? Suspicious Transac,2025-11-23 21:42:10,,,
+2,6,C0981,2025-09-08 12:45,8,85944890,9,87878471,1000000.0,US Dollar,5000000.0,Indian Rupee,Credit Card,? Suspicious Transac,2025-11-23 22:42:55,,,
+3,6,c12349,2025,9,85944890,10,87878478,50000.0,British Pound,500000.0,Australian Dollar,Cheque,? Suspicious Transac,2025-11-23 22:45:05,,,
+4,6,c12349,2025,9,85944890,10,87878478,50000.0,Indian Rupee,500000.0,Indian Rupee,Cheque,? Suspicious Transac,2025-11-23 22:45:28,,,
+5,6,C0987764,01-09-2022 00:15,10,80041FFE0,10,8002BCC60,47733.0,Indian Rupee,47733.0,Euro,Cheque,✅ Not Suspicious Tra,2025-11-23 23:32:52,,,
+6,6,C098578,01-09-2022 00:15,10,80041FFE0,10,8002BCC60,47733.0,Euro,47733.0,Australian Dollar,Cash,✅ Not Suspicious Tra,2025-11-24 00:03:56,,,
+7,6,C0985783,01-09-2022 00:15,10,80041FFE0,10,8002BCC60,47733.0,Indian Rupee,47733.0,Euro,Cheque,✅ Not Suspicious Tra,2025-11-24 00:14:28,,,
+8,6,C0987,01-09-2022 00:15,10,80041FFE0,10,8002BCC60,47733.0,Euro,47733.0,Australian Dollar,Cheque,✅ Not Suspicious Tra,2025-11-24 00:21:37,,,
+9,6,C09875,01-09-2022 00:15,10,80041FFE0,10,8002BCC60,47733.0,Indian Rupee,47733.0,US Dollar,ACH,✅ Not Suspicious Tra,2025-11-24 10:37:05,,,
